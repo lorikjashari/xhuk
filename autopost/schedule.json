@@ -518,6 +518,13 @@
   "yt": "6b1b7f46623bb2854048e7c4"
  },
  {
+  "due": "2027-01-08T11:00:00+01:00",
+  "name": "Pasqyra",
+  "tt": "6b1c5b80a005c256b60f43b0",
+  "ig": "6b1c5b80f0acc85bade0af4b",
+  "yt": null
+ },
+ {
   "due": "2027-01-08T21:00:00+01:00",
   "name": "Vagoni7P1",
   "tt": "6b1b8fd9623bb285404c94a6",
@@ -740,5 +747,12 @@
   "tt": null,
   "ig": null,
   "yt": "6b1b8b7f623bb285404bd258"
+ },
+ {
+  "due": "2027-01-26T21:00:00+01:00",
+  "name": "Pasqyra (YT)",
+  "tt": null,
+  "ig": null,
+  "yt": "6b1c5b812db604a5089e5c22"
  }
 ]
