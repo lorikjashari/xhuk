@@ -560,6 +560,13 @@
   "yt": "6b1b90c5623bb285404cc827"
  },
  {
+  "due": "2027-01-10T11:00:00+01:00",
+  "name": "Kukulla",
+  "tt": "6b1c5fe2f0acc85bade1f759",
+  "ig": "6b1c5fe32db604a5089fd245",
+  "yt": null
+ },
+ {
   "due": "2027-01-10T21:00:00+01:00",
   "name": "Vagoni7P3",
   "tt": "6b1b93e504d05f6a73730d86",
@@ -782,5 +789,12 @@
   "tt": null,
   "ig": null,
   "yt": "6b1c5db0f0acc85bade154d1"
+ },
+ {
+  "due": "2027-01-27T21:00:00+01:00",
+  "name": "Kukulla (YT)",
+  "tt": null,
+  "ig": null,
+  "yt": "6b1c5fe42db604a5089fd248"
  }
 ]
