@@ -539,6 +539,13 @@
   "yt": "6b1b8fda8bef3245b35bdc17"
  },
  {
+  "due": "2027-01-09T11:00:00+01:00",
+  "name": "Qiraja",
+  "tt": "6b1c5daff0acc85bade154ce",
+  "ig": "6b1c5dafa005c256b60fd715",
+  "yt": null
+ },
+ {
   "due": "2027-01-09T21:00:00+01:00",
   "name": "Vagoni7P2",
   "tt": "6b1b90c48bef3245b35c0e19",
@@ -761,5 +768,12 @@
   "tt": null,
   "ig": null,
   "yt": "6b1c5b812db604a5089e5c22"
+ },
+ {
+  "due": "2027-01-27T16:00:00+01:00",
+  "name": "Qiraja (YT)",
+  "tt": null,
+  "ig": null,
+  "yt": "6b1c5db0f0acc85bade154d1"
  }
 ]
