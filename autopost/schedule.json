@@ -623,6 +623,13 @@
   "yt": "6b1c5a0fb64bd9c0f1e4b406"
  },
  {
+  "due": "2027-01-13T11:00:00+01:00",
+  "name": "Videothirrja",
+  "tt": "6b1c6b202db604a508a33aea",
+  "ig": "6b1c6b21f0acc85bade5898c",
+  "yt": null
+ },
+ {
   "due": "2027-01-13T21:00:00+01:00",
   "name": "KullaP1",
   "tt": "6b1c662cf0acc85bade3db3c",
@@ -880,5 +887,12 @@
   "tt": null,
   "ig": null,
   "yt": "6b1c63fab64bd9c0f1e72ca1"
+ },
+ {
+  "due": "2027-02-03T16:00:00+01:00",
+  "name": "Videothirrja (YT)",
+  "tt": null,
+  "ig": null,
+  "yt": "6b1c6b218f298016c66396f9"
  }
 ]
