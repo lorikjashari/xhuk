@@ -1,0 +1,15 @@
+name: Buffer auto-fill
+on:
+  schedule:
+    - cron: "35 10 * * *"
+    - cron: "35 15 * * *"
+    - cron: "35 20 * * *"
+  workflow_dispatch:
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 autopost/fill.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
