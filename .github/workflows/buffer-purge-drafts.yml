@@ -1,0 +1,17 @@
+name: Buffer purge drafts (one-off)
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = only count drafts and show the mutation"
+        default: "1"
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 autopost/purge_drafts.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
